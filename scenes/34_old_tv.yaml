@@ -1,0 +1,61 @@
+Camera:
+  Pos: [3, 2, 4]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.1, 0.1] # Plastic Casing
+    Metallic: 0.0
+    Roughness: 0.6
+  - Color: [0.05, 0.05, 0.05] # Screen
+    Metallic: 0.2
+    Roughness: 0.1
+  - Color: [0.4, 0.2, 0.1] # Wood Panels
+    Metallic: 0.0
+    Roughness: 0.7
+
+Objects:
+  # Main Box
+  - Type: 1 # Box
+    Pos: [0, 0, 0]
+    Scale: [1.2, 0.8, 0.8]
+    Mat: 2
+    Op: 0
+
+  # Screen Tube
+  - Type: 1 # Box
+    Pos: [-0.2, 0, 0.1]
+    Scale: [0.8, 0.6, 0.8]
+    Mat: 0
+    Op: 0
+
+  # Screen Glass
+  - Type: 0 # Sphere (Curved Screen)
+    Pos: [-0.2, 0, 0.4]
+    Scale: [0.9, 0.7, 0.5]
+    Mat: 1
+    Op: 2 # Intersect with Box to make curved rect
+
+  # Actually, easier to subtract a box from a sphere? Or Union sphere onto front.
+  # Let's just place a curved box (RoundBox) slightly protruding
+  - Type: 3 # RoundBox
+    Pos: [-0.2, 0, 0.8]
+    Scale: [0.7, 0.5, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Antenna 1
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0.8, 0]
+    Rot: [0, 0, 0.4]
+    Scale: [0.02, 0.8, 0]
+    Mat: 0
+    Op: 0
+
+  # Antenna 2
+  - Type: 2 # Cylinder
+    Pos: [-0.5, 0.8, 0]
+    Rot: [0, 0, -0.4]
+    Scale: [0.02, 0.8, 0]
+    Mat: 0
+    Op: 0

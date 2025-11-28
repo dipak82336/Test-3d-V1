@@ -1,0 +1,39 @@
+Camera:
+  Pos: [2, 2, 2]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.8, 0.4] # Green
+    Metallic: 0.1
+    Roughness: 0.2
+  - Color: [1.0, 0.5, 0.0] # Orange Strip
+    Metallic: 0.0
+    Roughness: 0.2
+
+Objects:
+  # Main Body (Cone)
+  - Type: 7 # Cone
+    Pos: [0, 0.5, 0]
+    Scale: [1.0, 0.5, 0.8] # c, h?
+    # sdCone(p, c, h)
+    # c must be normalized. sin/cos.
+    # If radius is 1.0, height is 1.0, angle 45. c=[0.707, 0.707]
+    Scale: [0.707, 0.707, 1.0]
+    Rot: [3.14159, 0, 0] # Point down
+    Mat: 0
+    Op: 0
+
+  # Handle
+  - Type: 2 # Cylinder
+    Pos: [0, 1.0, 0]
+    Scale: [0.1, 0.5, 0]
+    Mat: 1
+    Op: 0
+
+  # Stripe (Torus)
+  - Type: 5 # Torus
+    Pos: [0, 0.5, 0]
+    Scale: [0.7, 0.05, 0]
+    Mat: 1
+    Op: 0

@@ -1,0 +1,60 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.6, 0.6, 0.6] # Steel Head
+    Metallic: 0.8
+    Roughness: 0.4
+  - Color: [0.5, 0.3, 0.1] # Wood Handle
+    Metallic: 0.0
+    Roughness: 0.7
+  - Color: [0.1, 0.1, 0.1] # Rubber Grip
+    Metallic: 0.0
+    Roughness: 0.9
+
+Objects:
+  # Handle
+  - Type: 2 # Cylinder
+    Pos: [0, -0.5, 0]
+    Scale: [0.1, 1.0, 0]
+    Mat: 1
+    Op: 0
+
+  # Grip
+  - Type: 2 # Cylinder
+    Pos: [0, -1.0, 0]
+    Scale: [0.11, 0.4, 0]
+    Mat: 2
+    Op: 0
+
+  # Head Center
+  - Type: 1 # Box
+    Pos: [0, 0.5, 0]
+    Scale: [0.2, 0.15, 0.15]
+    Mat: 0
+    Op: 0
+
+  # Striking Face
+  - Type: 2 # Cylinder
+    Pos: [0.3, 0.5, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.15, 0.2, 0]
+    Mat: 0
+    Op: 0
+
+  # Claw (Tapered box/curved?)
+  # Approximating with rotated boxes or just a wedge
+  - Type: 1 # Box
+    Pos: [-0.4, 0.45, 0]
+    Rot: [0, 0, 0.3]
+    Scale: [0.3, 0.05, 0.15]
+    Mat: 0
+    Op: 0
+  - Type: 1 # Box
+    Pos: [-0.4, 0.35, 0]
+    Rot: [0, 0, 0.6]
+    Scale: [0.25, 0.05, 0.15]
+    Mat: 0
+    Op: 0

@@ -1,0 +1,38 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.7, 0.7, 0.7] # Silver Metal
+    Metallic: 0.9
+    Roughness: 0.3
+  - Color: [0.0, 0.0, 0.0] # Screen Black
+    Metallic: 0.0
+    Roughness: 0.2
+
+Objects:
+  # Base
+  - Type: 1 # Box
+    Pos: [0, 0, 0]
+    Scale: [1.0, 0.05, 0.7]
+    Mat: 0
+    Op: 0
+
+  # Screen Lid
+  - Type: 1 # Box
+    Pos: [0, 0.6, -0.7] # Hinge at back
+    Rot: [0.3, 0, 0] # Angled open
+    Scale: [1.0, 0.6, 0.05] # Incorrect rotation logic?
+    # Center of rotation is 0,0,0 usually.
+    # Let's position it manually.
+    Mat: 0
+    Op: 0
+
+  # Screen Glass (Subtract/Union onto Lid)
+  - Type: 1 # Box
+    Pos: [0, 0.62, -0.68]
+    Rot: [0.3, 0, 0]
+    Scale: [0.9, 0.5, 0.01]
+    Mat: 1
+    Op: 0

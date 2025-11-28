@@ -1,0 +1,60 @@
+Camera:
+  Pos: [3, 4, 3]
+  LookAt: [0, 2, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.2, 0.2] # Black Metal
+    Metallic: 0.8
+    Roughness: 0.3
+  - Color: [0.9, 0.8, 0.6] # Fabric Shade (Warm White)
+    Metallic: 0.0
+    Roughness: 0.9
+    Emission: [0.1, 0.1, 0.1] # Slight glow
+
+Lights:
+  - Pos: [0, 3.5, 0] # Inside Shade
+    Color: [1.0, 0.9, 0.7]
+    Intensity: 5.0
+  - Pos: [5, 8, 5] # General
+    Color: [1.0, 1.0, 1.0]
+    Intensity: 1.0
+
+Objects:
+  # Base
+  - Type: 2 # Cylinder
+    Pos: [0, 0.05, 0]
+    Scale: [0.5, 0.05, 0]
+    Mat: 0
+    Op: 0
+
+  # Pole
+  - Type: 2 # Cylinder
+    Pos: [0, 1.8, 0]
+    Scale: [0.05, 1.8, 0]
+    Mat: 0
+    Op: 0
+
+  # Shade Outer
+  - Type: 7 # Cone
+    Pos: [0, 3.8, 0] # Peak at 3.8?
+    # Cone args: c (sin/cos angle), h (height)
+    # sdCone(p, c, h)
+    # c is [sin(a), cos(a)]
+    # Let's say angle is 20 deg. sin(20)=0.34, cos(20)=0.94
+    # Height 0.6
+    Scale: [0.5, 0.866, 0.6] # sin(30)=0.5, cos(30)=0.866
+    Rot: [3.14159, 0, 0] # Flip so it opens downwards? No, sdCone base is at -h. Tip at 0.
+    # sdCone: p[1] is along axis.
+    # Usually cone tip is at origin.
+    # If I rotate 180, tip points down.
+    Mat: 1
+    Op: 0
+
+  # Shade Inner (Subtract)
+  - Type: 7 # Cone
+    Pos: [0, 3.75, 0]
+    Scale: [0.45, 0.89, 0.6] # Slightly tighter angle?
+    Rot: [3.14159, 0, 0]
+    Mat: 1
+    Op: 1

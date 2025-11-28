@@ -1,0 +1,41 @@
+Camera:
+  Pos: [4, 3, 4]
+  LookAt: [0, 1.5, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.4, 0.25, 0.1] # Bark
+    Metallic: 0.0
+    Roughness: 0.9
+  - Color: [0.1, 0.6, 0.1] # Leaves
+    Metallic: 0.0
+    Roughness: 0.6
+
+Objects:
+  # Trunk
+  - Type: 7 # Cone
+    Pos: [0, 0, 0]
+    Scale: [0.2, 0.98, 1.5] # c, h
+    Mat: 0
+    Op: 0
+
+  # Foliage 1 (Bottom)
+  - Type: 7 # Cone
+    Pos: [0, 1.0, 0]
+    Scale: [0.6, 0.8, 1.0]
+    Mat: 1
+    Op: 0
+
+  # Foliage 2 (Mid)
+  - Type: 7 # Cone
+    Pos: [0, 1.8, 0]
+    Scale: [0.6, 0.8, 0.8]
+    Mat: 1
+    Op: 0
+
+  # Foliage 3 (Top)
+  - Type: 7 # Cone
+    Pos: [0, 2.4, 0]
+    Scale: [0.6, 0.8, 0.6]
+    Mat: 1
+    Op: 0

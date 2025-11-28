@@ -1,0 +1,54 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.9, 0.8, 0.2] # Yellow Plastic handle
+    Metallic: 0.0
+    Roughness: 0.3
+  - Color: [0.1, 0.1, 0.1] # Black Grip
+    Metallic: 0.0
+    Roughness: 0.8
+  - Color: [0.7, 0.7, 0.8] # Metal Shaft
+    Metallic: 0.9
+    Roughness: 0.3
+
+Objects:
+  # Handle Core
+  - Type: 2 # Cylinder
+    Pos: [-1.0, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.15, 0.6, 0]
+    Mat: 0
+    Op: 0
+
+  # Grip Stripes (Torus)
+  - Type: 5 # Torus
+    Pos: [-1.2, 0, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.15, 0.02, 0]
+    Mat: 1
+    Op: 0
+  - Type: 5 # Torus
+    Pos: [-0.8, 0, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.15, 0.02, 0]
+    Mat: 1
+    Op: 0
+
+  # Shaft
+  - Type: 2 # Cylinder
+    Pos: [0.2, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.05, 0.8, 0]
+    Mat: 2
+    Op: 0
+
+  # Tip
+  - Type: 7 # Cone
+    Pos: [1.1, 0, 0]
+    Rot: [0, 0, -1.57]
+    Scale: [0.1, 0.99, 0.2]
+    Mat: 2
+    Op: 0

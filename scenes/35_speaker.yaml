@@ -1,0 +1,37 @@
+Camera:
+  Pos: [2, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.1, 0.1] # Black Box
+    Metallic: 0.0
+    Roughness: 0.6
+  - Color: [0.2, 0.2, 0.2] # Cone
+    Metallic: 0.0
+    Roughness: 0.8
+
+Objects:
+  # Box
+  - Type: 1 # Box
+    Pos: [0, 0, 0]
+    Scale: [0.8, 1.2, 0.6]
+    Mat: 0
+    Op: 0
+
+  # Woofer
+  - Type: 0 # Sphere
+    Pos: [0, -0.4, 0.6]
+    Scale: [0.5, 0.5, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Tweeter
+  - Type: 0 # Sphere
+    Pos: [0, 0.6, 0.6]
+    Scale: [0.2, 0.2, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Indentations (Subtract slightly larger spheres to make cones concave?)
+  # Basic approach is convex domes for now.

@@ -1,0 +1,80 @@
+Camera:
+  Pos: [3, 3, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.9, 0.9, 0.9] # White Plastic
+    Metallic: 0.0
+    Roughness: 0.2
+  - Color: [0.1, 0.1, 0.1] # Black Motors
+    Metallic: 0.5
+    Roughness: 0.5
+
+Objects:
+  # Center
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0]
+    Scale: [0.6, 0.6, 0.6]
+    Mat: 0
+    Op: 0
+
+  # Arm 1
+  - Type: 2 # Cylinder
+    Pos: [1.0, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.1, 0.6, 0]
+    Mat: 0
+    Op: 0
+
+  # Arm 2
+  - Type: 2 # Cylinder
+    Pos: [-1.0, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.1, 0.6, 0]
+    Mat: 0
+    Op: 0
+
+  # Arm 3
+  - Type: 2 # Cylinder
+    Pos: [0, 0, 1.0]
+    Rot: [1.57, 0, 0]
+    Scale: [0.1, 0.6, 0]
+    Mat: 0
+    Op: 0
+
+  # Arm 4
+  - Type: 2 # Cylinder
+    Pos: [0, 0, -1.0]
+    Rot: [1.57, 0, 0]
+    Scale: [0.1, 0.6, 0]
+    Mat: 0
+    Op: 0
+
+  # Propeller 1
+  - Type: 2 # Cylinder
+    Pos: [1.6, 0.1, 0]
+    Scale: [0.4, 0.05, 0]
+    Mat: 1
+    Op: 0
+
+  # Propeller 2
+  - Type: 2 # Cylinder
+    Pos: [-1.6, 0.1, 0]
+    Scale: [0.4, 0.05, 0]
+    Mat: 1
+    Op: 0
+
+  # Propeller 3
+  - Type: 2 # Cylinder
+    Pos: [0, 0.1, 1.6]
+    Scale: [0.4, 0.05, 0]
+    Mat: 1
+    Op: 0
+
+  # Propeller 4
+  - Type: 2 # Cylinder
+    Pos: [0, 0.1, -1.6]
+    Scale: [0.4, 0.05, 0]
+    Mat: 1
+    Op: 0

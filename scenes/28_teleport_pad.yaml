@@ -1,0 +1,35 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.2, 0.2] # Dark Grey Metal
+    Metallic: 0.8
+    Roughness: 0.4
+  - Color: [0.2, 0.2, 1.0] # Blue Glow
+    Metallic: 0.0
+    Roughness: 0.0
+    Emission: [0.4, 0.4, 2.0]
+
+Objects:
+  # Base Platform
+  - Type: 8 # HexPrism
+    Pos: [0, 0, 0]
+    Scale: [1.5, 0.2, 0]
+    Mat: 0
+    Op: 0
+
+  # Emitter Ring
+  - Type: 5 # Torus
+    Pos: [0, 0.2, 0]
+    Scale: [1.2, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Float Crystal
+  - Type: 8 # HexPrism (Vertical)
+    Pos: [0, 1.0, 0]
+    Scale: [0.3, 0.6, 0]
+    Mat: 1
+    Op: 0

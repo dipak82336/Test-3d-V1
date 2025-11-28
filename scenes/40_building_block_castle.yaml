@@ -1,0 +1,57 @@
+Camera:
+  Pos: [3, 4, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.9, 0.1, 0.1] # Red
+    Metallic: 0.0
+    Roughness: 0.1
+  - Color: [0.1, 0.1, 0.9] # Blue
+    Metallic: 0.0
+    Roughness: 0.1
+  - Color: [0.9, 0.9, 0.1] # Yellow
+    Metallic: 0.0
+    Roughness: 0.1
+
+Objects:
+  # Base Wall
+  - Type: 1 # Box
+    Pos: [0, 0.5, 0]
+    Scale: [1.2, 0.5, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Tower Left
+  - Type: 2 # Cylinder
+    Pos: [-1.4, 0.8, 0]
+    Scale: [0.4, 0.8, 0]
+    Mat: 2
+    Op: 0
+  # Cone Top Left
+  - Type: 7 # Cone
+    Pos: [-1.4, 2.0, 0]
+    Scale: [0.4, 0.6, 0.6]
+    Mat: 0
+    Op: 0
+
+  # Tower Right
+  - Type: 2 # Cylinder
+    Pos: [1.4, 0.8, 0]
+    Scale: [0.4, 0.8, 0]
+    Mat: 2
+    Op: 0
+  # Cone Top Right
+  - Type: 7 # Cone
+    Pos: [1.4, 2.0, 0]
+    Scale: [0.4, 0.6, 0.6]
+    Mat: 0
+    Op: 0
+
+  # Arch Cut
+  - Type: 2 # Cylinder
+    Pos: [0, 0, 0]
+    Rot: [1.57, 0, 0]
+    Scale: [0.3, 1.0, 0]
+    Mat: 0
+    Op: 1 # Subtract
