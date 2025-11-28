@@ -1,0 +1,48 @@
+Camera:
+  Pos: [5.0, 3.0, 5.0]
+  LookAt: [0.0, 0.5, 0.0]
+  FOV: 50.0
+
+Materials:
+  - Color: [0.1, 0.1, 0.2] # 0 Dark Matter
+    Metallic: 0.8
+    Roughness: 0.2
+  - Color: [0.0, 0.8, 1.0] # 1 Neon Blue (Emission)
+    Metallic: 0.0
+    Roughness: 1.0
+    Emission: [0.0, 0.4, 0.5]
+
+Lights:
+  - Pos: [0.0, 6.0, 0.0]
+    Color: [0.2, 0.2, 0.5]
+    Intensity: 0.5
+  - Pos: [3.0, 2.0, 3.0]
+    Color: [0.0, 0.8, 1.0]
+    Intensity: 1.0
+
+Objects:
+  # Main Bench Body (Smooth Union)
+  - Type: 3 # RoundBox
+    Pos: [0, 0.5, 0]
+    Scale: [2.0, 0.2, 0.8]
+    Mat: 0
+
+  # Support Left
+  - Type: 1 # Box
+    Pos: [-1.5, 0.25, 0]
+    Scale: [0.2, 0.25, 0.6]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Support Right
+  - Type: 1 # Box
+    Pos: [1.5, 0.25, 0]
+    Scale: [0.2, 0.25, 0.6]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Glow Strip
+  - Type: 1 # Box
+    Pos: [0, 0.5, 0]
+    Scale: [2.1, 0.05, 0.05]
+    Mat: 1
