@@ -1,0 +1,54 @@
+Camera:
+  Pos: [3.0, 3.0, 4.0]
+  LookAt: [0.0, 1.0, 0.0]
+  FOV: 50.0
+
+Materials:
+  - Color: [0.8, 0.1, 0.1] # 0 Red Plastic
+    Metallic: 0.0
+    Roughness: 0.2
+  - Color: [0.9, 0.9, 0.9] # 1 Chrome
+    Metallic: 1.0
+    Roughness: 0.1
+
+Lights:
+  - Pos: [4.0, 6.0, 4.0]
+    Color: [1.0, 1.0, 1.0]
+    Intensity: 1.0
+
+Objects:
+  # Seat
+  - Type: 1 # Box
+    Pos: [0, 1.0, 0]
+    Scale: [0.8, 0.1, 0.8]
+    Mat: 0
+
+  # Backrest
+  - Type: 1 # Box
+    Pos: [0, 1.8, -0.7]
+    Scale: [0.8, 0.8, 0.1]
+    Mat: 0
+
+  # Leg 1
+  - Type: 1 # Box
+    Pos: [0.7, 0.5, 0.7]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 1
+
+  # Leg 2
+  - Type: 1 # Box
+    Pos: [-0.7, 0.5, 0.7]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 1
+
+  # Leg 3
+  - Type: 1 # Box
+    Pos: [0.7, 0.5, -0.7]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 1
+
+  # Leg 4
+  - Type: 1 # Box
+    Pos: [-0.7, 0.5, -0.7]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 1

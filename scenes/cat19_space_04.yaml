@@ -1,0 +1,26 @@
+Camera:
+  FOV: 50.0
+  LookAt: [0.0, 1.0, 0.0]
+  Pos: [5.0, 4.0, 5.0]
+Lights:
+- Color: [1.0, 0.95, 0.9]
+  Intensity: 1.2
+  Pos: [5.0, 8.0, 5.0]
+- Color: [0.2, 0.2, 0.3]
+  Intensity: 0.5
+  Pos: [-5.0, 4.0, -5.0]
+Materials:
+- Color: [0.7, 0.7, 0.7]
+  Metallic: 1.0
+  Roughness: 0.3
+Objects:
+- Mat: 0
+  Pos: [0, 0.5, 0]
+  Rot: [3.14, 0, 0]
+  Scale: [0.0, 0.5, 0.4]
+  Type: 7
+- Mat: 0
+  Pos: [0, 0.2, 0]
+  Rot: [1.57, 0, 0]
+  Scale: [0.45, 0.05, 0]
+  Type: 5

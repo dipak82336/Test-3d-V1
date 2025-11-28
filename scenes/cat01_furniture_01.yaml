@@ -1,0 +1,51 @@
+Camera:
+  Pos: [4.0, 3.0, 4.0]
+  LookAt: [0.0, 1.0, 0.0]
+  FOV: 50.0
+
+Materials:
+  - Color: [0.6, 0.4, 0.2] # 0 Wood
+    Metallic: 0.0
+    Roughness: 0.8
+  - Color: [0.1, 0.1, 0.1] # 1 Dark Metal
+    Metallic: 0.8
+    Roughness: 0.4
+
+Lights:
+  - Pos: [5.0, 8.0, 5.0]
+    Color: [1.0, 1.0, 1.0]
+    Intensity: 1.2
+  - Pos: [-5.0, 4.0, -5.0]
+    Color: [0.2, 0.2, 0.3]
+    Intensity: 0.8
+
+Objects:
+  # Seat
+  - Type: 2 # Cylinder
+    Pos: [0, 1.0, 0]
+    Scale: [1.0, 0.1, 1.0]
+    Mat: 0
+
+  # Leg 1
+  - Type: 2
+    Pos: [0.6, 0.5, 0.6]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 0
+
+  # Leg 2
+  - Type: 2
+    Pos: [-0.6, 0.5, 0.6]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 0
+
+  # Leg 3
+  - Type: 2
+    Pos: [0.6, 0.5, -0.6]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 0
+
+  # Leg 4
+  - Type: 2
+    Pos: [-0.6, 0.5, -0.6]
+    Scale: [0.1, 0.5, 0.1]
+    Mat: 0
