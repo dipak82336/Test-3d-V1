@@ -1,0 +1,55 @@
+Camera:
+  Pos: [3, 3, 4]
+  LookAt: [0, 1, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.6, 0.4, 0.2] # Wood
+    Metallic: 0.0
+    Roughness: 0.8
+  - Color: [0.2, 0.3, 0.5] # Fabric Blue
+    Metallic: 0.0
+    Roughness: 0.9
+
+Objects:
+  # Seat
+  - Type: 3 # RoundBox
+    Pos: [0, 1.0, 0]
+    Scale: [0.6, 0.1, 0.6]
+    Mat: 1
+    Op: 0 # Union
+
+  # Backrest
+  - Type: 3 # RoundBox
+    Pos: [0, 1.8, -0.5]
+    Scale: [0.6, 0.7, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Leg FL
+  - Type: 2 # Cylinder
+    Pos: [-0.5, 0.5, 0.5]
+    Scale: [0.08, 0.5, 0] # r, h
+    Mat: 0
+    Op: 0
+
+  # Leg FR
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0.5, 0.5]
+    Scale: [0.08, 0.5, 0]
+    Mat: 0
+    Op: 0
+
+  # Leg BL
+  - Type: 2 # Cylinder
+    Pos: [-0.5, 0.5, -0.5]
+    Scale: [0.08, 0.5, 0]
+    Mat: 0
+    Op: 0
+
+  # Leg BR
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0.5, -0.5]
+    Scale: [0.08, 0.5, 0]
+    Mat: 0
+    Op: 0

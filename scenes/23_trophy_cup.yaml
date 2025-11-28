@@ -1,0 +1,64 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 1, 0]
+  FOV: 50
+
+Materials:
+  - Color: [1.0, 0.8, 0.2] # Gold
+    Metallic: 1.0
+    Roughness: 0.2
+  - Color: [0.1, 0.1, 0.1] # Black Base
+    Metallic: 0.0
+    Roughness: 0.4
+
+Objects:
+  # Base
+  - Type: 1 # Box
+    Pos: [0, 0.2, 0]
+    Scale: [0.4, 0.2, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Stem
+  - Type: 2 # Cylinder
+    Pos: [0, 0.6, 0]
+    Scale: [0.1, 0.4, 0]
+    Mat: 0
+    Op: 0
+
+  # Cup Body (Sphere + Flat top cut)
+  - Type: 0 # Sphere
+    Pos: [0, 1.2, 0]
+    Scale: [0.6, 0.6, 0.6]
+    Mat: 0
+    Op: 0
+
+  # Hollow Cup
+  - Type: 0 # Sphere
+    Pos: [0, 1.4, 0]
+    Scale: [0.55, 0.55, 0.55]
+    Mat: 0
+    Op: 1 # Subtract
+
+  # Top Cut
+  - Type: 1 # Box
+    Pos: [0, 2.0, 0]
+    Scale: [1.0, 0.4, 1.0]
+    Mat: 0
+    Op: 1 # Subtract
+
+  # Handle Left (Torus)
+  - Type: 5 # Torus
+    Pos: [-0.6, 1.2, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.3, 0.05, 0]
+    Mat: 0
+    Op: 0
+
+  # Handle Right (Torus)
+  - Type: 5 # Torus
+    Pos: [0.6, 1.2, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.3, 0.05, 0]
+    Mat: 0
+    Op: 0

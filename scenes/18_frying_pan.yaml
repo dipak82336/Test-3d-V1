@@ -1,0 +1,35 @@
+Camera:
+  Pos: [2, 3, 2]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.15, 0.15, 0.15] # Cast Iron
+    Metallic: 0.6
+    Roughness: 0.6
+  - Color: [0.05, 0.05, 0.05] # Non-stick surface
+    Metallic: 0.2
+    Roughness: 0.4
+
+Objects:
+  # Pan Base
+  - Type: 2 # Cylinder
+    Pos: [0, 0.1, 0]
+    Scale: [1.2, 0.1, 0]
+    Mat: 0
+    Op: 0
+
+  # Pan Inner (Hollow)
+  - Type: 2 # Cylinder
+    Pos: [0, 0.15, 0]
+    Scale: [1.1, 0.1, 0]
+    Mat: 1
+    Op: 1 # Subtract
+
+  # Handle
+  - Type: 2 # Cylinder
+    Pos: [1.8, 0.15, 0]
+    Rot: [0, 0, 1.57] # Lay flat
+    Scale: [0.1, 0.8, 0]
+    Mat: 0
+    Op: 0

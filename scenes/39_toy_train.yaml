@@ -1,0 +1,81 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.1, 0.1] # Black
+    Metallic: 0.2
+    Roughness: 0.5
+  - Color: [0.8, 0.1, 0.1] # Red Body
+    Metallic: 0.0
+    Roughness: 0.4
+  - Color: [0.8, 0.6, 0.1] # Gold Trim
+    Metallic: 0.8
+    Roughness: 0.3
+
+Objects:
+  # Boiler
+  - Type: 2 # Cylinder
+    Pos: [0, 0.4, 0]
+    Rot: [1.57, 0, 0]
+    Scale: [0.4, 1.0, 0]
+    Mat: 1
+    Op: 0
+
+  # Cab
+  - Type: 1 # Box
+    Pos: [0, 0.6, -0.8]
+    Scale: [0.45, 0.6, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Funnel
+  - Type: 7 # Cone
+    Pos: [0, 0.8, 0.6]
+    Scale: [0.2, 0.4, 0.4] # c, h
+    Mat: 2
+    Op: 0
+
+  # Wheels
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.2, 0.1, 0]
+    Mat: 0
+    Op: 0
+
+  - Type: 2 # Cylinder
+    Pos: [-0.5, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.2, 0.1, 0]
+    Mat: 0
+    Op: 0
+
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0, 0.6]
+    Rot: [0, 0, 1.57]
+    Scale: [0.2, 0.1, 0]
+    Mat: 0
+    Op: 0
+
+  - Type: 2 # Cylinder
+    Pos: [-0.5, 0, 0.6]
+    Rot: [0, 0, 1.57]
+    Scale: [0.2, 0.1, 0]
+    Mat: 0
+    Op: 0
+
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0, -0.6]
+    Rot: [0, 0, 1.57]
+    Scale: [0.2, 0.1, 0]
+    Mat: 0
+    Op: 0
+
+  - Type: 2 # Cylinder
+    Pos: [-0.5, 0, -0.6]
+    Rot: [0, 0, 1.57]
+    Scale: [0.2, 0.1, 0]
+    Mat: 0
+    Op: 0

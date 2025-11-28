@@ -1,0 +1,50 @@
+Camera:
+  Pos: [3, 2, 4]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.5, 0.5, 0.5] # Concrete
+    Metallic: 0.0
+    Roughness: 0.8
+  - Color: [0.8, 0.2, 0.2] # Steel Beams
+    Metallic: 0.7
+    Roughness: 0.4
+
+Objects:
+  # Deck
+  - Type: 1 # Box
+    Pos: [0, 0, 0]
+    Scale: [2.0, 0.1, 0.8]
+    Mat: 0
+    Op: 0
+
+  # Arch Support
+  - Type: 5 # Torus (Half embedded)
+    Pos: [0, -1.0, 0]
+    Rot: [1.57, 0, 0] # Upright
+    Scale: [1.8, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Pillars
+  - Type: 2 # Cylinder
+    Pos: [1.5, -0.5, 0.7]
+    Scale: [0.1, 0.5, 0]
+    Mat: 0
+    Op: 0
+  - Type: 2 # Cylinder
+    Pos: [1.5, -0.5, -0.7]
+    Scale: [0.1, 0.5, 0]
+    Mat: 0
+    Op: 0
+  - Type: 2 # Cylinder
+    Pos: [-1.5, -0.5, 0.7]
+    Scale: [0.1, 0.5, 0]
+    Mat: 0
+    Op: 0
+  - Type: 2 # Cylinder
+    Pos: [-1.5, -0.5, -0.7]
+    Scale: [0.1, 0.5, 0]
+    Mat: 0
+    Op: 0

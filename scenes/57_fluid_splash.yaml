@@ -1,0 +1,38 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.4, 0.9] # Blue Water
+    Metallic: 0.1
+    Roughness: 0.1
+
+Objects:
+  # Main Blob
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0]
+    Scale: [0.8, 0.8, 0.8]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Splat 1
+  - Type: 0 # Sphere
+    Pos: [0.8, 0.5, 0]
+    Scale: [0.4, 0.4, 0.4]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Splat 2
+  - Type: 0 # Sphere
+    Pos: [-0.6, 0.6, 0.4]
+    Scale: [0.3, 0.5, 0.3]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Droplet
+  - Type: 0 # Sphere
+    Pos: [0, 1.2, 0]
+    Scale: [0.2, 0.25, 0.2]
+    Mat: 0
+    Op: 3

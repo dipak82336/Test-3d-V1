@@ -1,0 +1,83 @@
+Camera:
+  Pos: [4, 3, 5]
+  LookAt: [0, 0.5, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.3, 0.1, 0.05] # Leather
+    Metallic: 0.1
+    Roughness: 0.5
+  - Color: [0.1, 0.1, 0.1] # Feet (Black Wood)
+    Metallic: 0.0
+    Roughness: 0.8
+
+Objects:
+  # Base Platform
+  - Type: 3 # RoundBox
+    Pos: [0, 0.4, 0]
+    Scale: [1.2, 0.3, 0.5]
+    Mat: 0
+    Op: 0
+
+  # Backrest
+  - Type: 3 # RoundBox
+    Pos: [0, 0.8, -0.4]
+    Scale: [1.2, 0.6, 0.2]
+    Mat: 0
+    Op: 0
+
+  # Arm Left
+  - Type: 3 # RoundBox
+    Pos: [-1.3, 0.6, 0]
+    Scale: [0.2, 0.4, 0.5]
+    Mat: 0
+    Op: 0
+
+  # Arm Right
+  - Type: 3 # RoundBox
+    Pos: [1.3, 0.6, 0]
+    Scale: [0.2, 0.4, 0.5]
+    Mat: 0
+    Op: 0
+
+  # Cushion 1
+  - Type: 3 # RoundBox
+    Pos: [-0.55, 0.8, 0.1]
+    Scale: [0.5, 0.1, 0.4]
+    Mat: 0
+    Op: 0
+
+  # Cushion 2
+  - Type: 3 # RoundBox
+    Pos: [0.55, 0.8, 0.1]
+    Scale: [0.5, 0.1, 0.4]
+    Mat: 0
+    Op: 0
+
+  # Feet FL
+  - Type: 2 # Cylinder
+    Pos: [-1.0, 0.1, 0.4]
+    Scale: [0.1, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Feet FR
+  - Type: 2 # Cylinder
+    Pos: [1.0, 0.1, 0.4]
+    Scale: [0.1, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Feet BL
+  - Type: 2 # Cylinder
+    Pos: [-1.0, 0.1, -0.4]
+    Scale: [0.1, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Feet BR
+  - Type: 2 # Cylinder
+    Pos: [1.0, 0.1, -0.4]
+    Scale: [0.1, 0.1, 0]
+    Mat: 1
+    Op: 0

@@ -1,0 +1,47 @@
+Camera:
+  Pos: [3, 3, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.8, 0.1, 0.5] # Magenta
+    Metallic: 0.2
+    Roughness: 0.2
+
+Objects:
+  # Not a real Mobius strip (requires twisting domain), but we can approximate a twisted loop.
+  # Torus + Twist is hard in this limited engine.
+  # Let's use a chain of rotated boxes.
+
+  - Type: 5 # Torus
+    Pos: [0, 0, 0]
+    Scale: [1.0, 0.2, 0]
+    Mat: 0
+    Op: 0
+
+  # Subtract a twisted box?
+  # Let's just make a twisted ring using multiple unions.
+  - Type: 1 # Box
+    Pos: [1.0, 0, 0]
+    Rot: [0.5, 0, 0]
+    Scale: [0.3, 0.05, 0.2]
+    Mat: 0
+    Op: 0
+  - Type: 1 # Box
+    Pos: [0, 0, 1.0]
+    Rot: [0, 1.57, 0.5]
+    Scale: [0.3, 0.05, 0.2]
+    Mat: 0
+    Op: 0
+  - Type: 1 # Box
+    Pos: [-1.0, 0, 0]
+    Rot: [-0.5, 0, 0]
+    Scale: [0.3, 0.05, 0.2]
+    Mat: 0
+    Op: 0
+  - Type: 1 # Box
+    Pos: [0, 0, -1.0]
+    Rot: [0, 1.57, -0.5]
+    Scale: [0.3, 0.05, 0.2]
+    Mat: 0
+    Op: 0

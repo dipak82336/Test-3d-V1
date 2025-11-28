@@ -1,0 +1,65 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.7, 0.7, 0.7] # Silver
+    Metallic: 0.8
+    Roughness: 0.2
+  - Color: [0.2, 0.2, 0.8] # Blue Paint
+    Metallic: 0.4
+    Roughness: 0.4
+
+Objects:
+  # Body
+  - Type: 1 # Box
+    Pos: [0, 0, 0]
+    Scale: [0.5, 0.6, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Head
+  - Type: 3 # RoundBox
+    Pos: [0, 1.0, 0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+
+  # Arm Left
+  - Type: 2 # Cylinder
+    Pos: [-0.7, 0, 0]
+    Rot: [0, 0, 0.5]
+    Scale: [0.1, 0.4, 0]
+    Mat: 0
+    Op: 0
+
+  # Arm Right
+  - Type: 2 # Cylinder
+    Pos: [0.7, 0, 0]
+    Rot: [0, 0, -0.5]
+    Scale: [0.1, 0.4, 0]
+    Mat: 0
+    Op: 0
+
+  # Leg Left
+  - Type: 1 # Box
+    Pos: [-0.3, -1.0, 0]
+    Scale: [0.15, 0.4, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Leg Right
+  - Type: 1 # Box
+    Pos: [0.3, -1.0, 0]
+    Scale: [0.15, 0.4, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Winder Key
+  - Type: 5 # Torus
+    Pos: [0, 0, -0.5]
+    Rot: [0, 0, 0]
+    Scale: [0.2, 0.05, 0]
+    Mat: 0
+    Op: 0

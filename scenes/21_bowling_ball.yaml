@@ -1,0 +1,38 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.1, 0.3] # Dark Blue Marble
+    Metallic: 0.1
+    Roughness: 0.1
+
+Objects:
+  # Ball
+  - Type: 0 # Sphere
+    Pos: [0, 1.0, 0]
+    Scale: [1.0, 1.0, 1.0]
+    Mat: 0
+    Op: 0
+
+  # Hole 1 (Thumb)
+  - Type: 0 # Sphere
+    Pos: [0.6, 1.5, 0.4]
+    Scale: [0.12, 0.12, 0.12]
+    Mat: 0
+    Op: 1 # Subtract
+
+  # Hole 2 (Finger)
+  - Type: 0 # Sphere
+    Pos: [0.7, 1.3, 0.0]
+    Scale: [0.12, 0.12, 0.12]
+    Mat: 0
+    Op: 1 # Subtract
+
+  # Hole 3 (Finger)
+  - Type: 0 # Sphere
+    Pos: [0.6, 1.5, -0.4]
+    Scale: [0.12, 0.12, 0.12]
+    Mat: 0
+    Op: 1 # Subtract

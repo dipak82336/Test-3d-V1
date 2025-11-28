@@ -1,0 +1,42 @@
+Camera:
+  Pos: [2, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.1, 0.1] # Black Body
+    Metallic: 0.0
+    Roughness: 0.6
+  - Color: [0.1, 0.1, 0.2] # Lens Glass
+    Metallic: 0.0
+    Roughness: 0.0
+
+Objects:
+  # Body
+  - Type: 3 # RoundBox
+    Pos: [0, 0, 0]
+    Scale: [0.8, 0.5, 0.3]
+    Mat: 0
+    Op: 0
+
+  # Lens Barrel
+  - Type: 2 # Cylinder
+    Pos: [0, 0, 0.4]
+    Rot: [1.57, 0, 0]
+    Scale: [0.35, 0.4, 0]
+    Mat: 0
+    Op: 0
+
+  # Lens Glass
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0.8]
+    Scale: [0.3, 0.3, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Shutter Button
+  - Type: 2 # Cylinder
+    Pos: [0.5, 0.5, 0]
+    Scale: [0.1, 0.1, 0]
+    Mat: 0
+    Op: 0
