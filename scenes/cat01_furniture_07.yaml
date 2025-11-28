@@ -1,0 +1,54 @@
+Camera:
+  Pos: [3.0, 4.0, 3.0]
+  LookAt: [0.0, 2.0, 0.0]
+  FOV: 50.0
+
+Materials:
+  - Color: [0.1, 0.1, 0.1] # 0 Black Vinyl
+    Metallic: 0.1
+    Roughness: 0.3
+  - Color: [0.8, 0.8, 0.8] # 1 Chrome
+    Metallic: 1.0
+    Roughness: 0.2
+
+Lights:
+  - Pos: [2.0, 6.0, 4.0]
+    Color: [1.0, 1.0, 1.0]
+    Intensity: 1.0
+
+Objects:
+  # Seat
+  - Type: 2 # Cylinder
+    Pos: [0, 2.5, 0]
+    Scale: [0.6, 0.1, 0.6]
+    Mat: 0
+
+  # Leg 1
+  - Type: 2 # Cylinder
+    Pos: [0.4, 1.25, 0.4]
+    Scale: [0.05, 1.25, 0.05]
+    Mat: 1
+
+  # Leg 2
+  - Type: 2 # Cylinder
+    Pos: [-0.4, 1.25, 0.4]
+    Scale: [0.05, 1.25, 0.05]
+    Mat: 1
+
+  # Leg 3
+  - Type: 2 # Cylinder
+    Pos: [0.4, 1.25, -0.4]
+    Scale: [0.05, 1.25, 0.05]
+    Mat: 1
+
+  # Leg 4
+  - Type: 2 # Cylinder
+    Pos: [-0.4, 1.25, -0.4]
+    Scale: [0.05, 1.25, 0.05]
+    Mat: 1
+
+  # Ring (Torus)
+  - Type: 5 # Torus
+    Pos: [0, 0.8, 0]
+    Scale: [0.45, 0.03, 1.0] # Scale for torus: [major, minor, unused]
+    Mat: 1

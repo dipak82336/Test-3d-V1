@@ -1,0 +1,66 @@
+Camera:
+  Pos: [5.0, 4.0, 6.0]
+  LookAt: [0.0, 0.8, 0.0]
+  FOV: 50.0
+
+Materials:
+  - Color: [0.6, 0.1, 0.1] # 0 Red Fabric
+    Metallic: 0.0
+    Roughness: 0.9
+  - Color: [0.3, 0.2, 0.1] # 1 Dark Wood
+    Metallic: 0.0
+    Roughness: 0.6
+
+Lights:
+  - Pos: [3.0, 6.0, 6.0]
+    Color: [1.0, 1.0, 0.9]
+    Intensity: 1.0
+
+Objects:
+  # Seat
+  - Type: 3 # RoundBox
+    Pos: [0, 0.6, 0]
+    Scale: [1.8, 0.3, 0.7]
+    Mat: 0
+
+  # Backrest
+  - Type: 3 # RoundBox
+    Pos: [0, 1.2, -0.6]
+    Scale: [1.8, 0.6, 0.2]
+    Mat: 0
+
+  # Armrest L
+  - Type: 3 # RoundBox
+    Pos: [-1.8, 0.8, 0]
+    Scale: [0.2, 0.4, 0.7]
+    Mat: 0
+
+  # Armrest R
+  - Type: 3 # RoundBox
+    Pos: [1.8, 0.8, 0]
+    Scale: [0.2, 0.4, 0.7]
+    Mat: 0
+
+  # Foot 1
+  - Type: 0 # Sphere
+    Pos: [1.6, 0.15, 0.5]
+    Scale: [0.15, 0.15, 0.15]
+    Mat: 1
+
+  # Foot 2
+  - Type: 0 # Sphere
+    Pos: [-1.6, 0.15, 0.5]
+    Scale: [0.15, 0.15, 0.15]
+    Mat: 1
+
+  # Foot 3
+  - Type: 0 # Sphere
+    Pos: [1.6, 0.15, -0.5]
+    Scale: [0.15, 0.15, 0.15]
+    Mat: 1
+
+  # Foot 4
+  - Type: 0 # Sphere
+    Pos: [-1.6, 0.15, -0.5]
+    Scale: [0.15, 0.15, 0.15]
+    Mat: 1

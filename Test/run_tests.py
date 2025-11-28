@@ -16,11 +16,7 @@ def render_multi_view(yaml_path, output_base, width=400, height=300):
     
     # Views
     views = [
-        ('main', scene['camera']['Pos'], scene['camera']['LookAt']),
-        ('front', [0, 2, 8], [0, 0, 0]),
-        ('back', [0, 2, -8], [0, 0, 0]),
-        ('left', [-8, 2, 0], [0, 0, 0]),
-        ('right', [8, 2, 0], [0, 0, 0])
+        ('main', scene['camera']['Pos'], scene['camera']['LookAt'])
     ]
     
     buffer = np.zeros((height * width * 3), dtype=np.float32)
@@ -56,14 +52,16 @@ def main():
         os.makedirs(output_dir)
         
     tests = [
-        '01_basic_primitives.yaml',
-        '02_transform_stress.yaml',
-        '03_material_study.yaml',
-        '04_boolean_logic.yaml',
-        '05_hierarchical_chain.yaml',
-        '06_organic_blending.yaml',
-        '07_infinite_grid.yaml',
-        '08_complex_structure.yaml'
+        'cat01_furniture_01.yaml',
+        'cat01_furniture_02.yaml',
+        'cat01_furniture_03.yaml',
+        'cat01_furniture_04.yaml',
+        'cat01_furniture_05.yaml',
+        'cat01_furniture_06.yaml',
+        'cat01_furniture_07.yaml',
+        'cat01_furniture_08.yaml',
+        'cat01_furniture_09.yaml',
+        'cat01_furniture_10.yaml'
     ]
     
     for test in tests:

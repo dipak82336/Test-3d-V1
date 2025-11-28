@@ -1,0 +1,66 @@
+Camera:
+  Pos: [3.0, 4.0, 5.0]
+  LookAt: [0.0, 1.5, 0.0]
+  FOV: 50.0
+
+Materials:
+  - Color: [0.8, 0.6, 0.1] # 0 Gold
+    Metallic: 1.0
+    Roughness: 0.2
+  - Color: [0.4, 0.0, 0.4] # 1 Purple Velvet
+    Metallic: 0.0
+    Roughness: 0.8
+
+Lights:
+  - Pos: [0.0, 5.0, 5.0]
+    Color: [1.0, 0.9, 0.8]
+    Intensity: 1.5
+
+Objects:
+  # Base
+  - Type: 1 # Box
+    Pos: [0, 0.4, 0]
+    Scale: [1.2, 0.4, 1.2]
+    Mat: 0
+
+  # Seat Cushion
+  - Type: 3 # RoundBox
+    Pos: [0, 0.9, 0]
+    Scale: [1.0, 0.1, 1.0]
+    Mat: 1
+
+  # Backrest Frame
+  - Type: 1 # Box
+    Pos: [0, 2.0, -1.0]
+    Scale: [1.2, 1.5, 0.2]
+    Mat: 0
+
+  # Backrest Cushion
+  - Type: 3 # RoundBox
+    Pos: [0, 2.0, -0.9]
+    Scale: [0.9, 1.2, 0.1]
+    Mat: 1
+
+  # Armrest L
+  - Type: 1 # Box
+    Pos: [-1.0, 1.2, 0]
+    Scale: [0.2, 0.4, 1.2]
+    Mat: 0
+
+  # Armrest R
+  - Type: 1 # Box
+    Pos: [1.0, 1.2, 0]
+    Scale: [0.2, 0.4, 1.2]
+    Mat: 0
+
+  # Decor 1
+  - Type: 0 # Sphere
+    Pos: [-1.0, 3.5, -1.0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+
+  # Decor 2
+  - Type: 0 # Sphere
+    Pos: [1.0, 3.5, -1.0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
