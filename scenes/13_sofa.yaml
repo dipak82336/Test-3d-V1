@@ -1,0 +1,102 @@
+Camera:
+  Pos: [3, 2.5, 4]
+  LookAt: [0, 0.5, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.35, 0.15, 0.1] # Leather (Red-Brown)
+    Metallic: 0.0
+    Roughness: 0.9 # Triggers Noise
+  - Color: [0.1, 0.1, 0.1] # Feet (Dark Wood)
+    Metallic: 0.0
+    Roughness: 0.8
+
+Objects:
+  # --- Frame / Base ---
+  # Main Platform
+  - Type: 1 # Box (Hard frame)
+    Pos: [0, 0.4, 0]
+    Scale: [1.1, 0.15, 0.45]
+    Mat: 0
+    Op: 0
+
+  # --- Seat Cushions (Puffy) ---
+  # Left Seat
+  - Type: 11 # PuffyBox
+    Pos: [-0.55, 0.7, 0.05]
+    Scale: [0.5, 0.15, 0.4]
+    Mat: 0
+    Op: 0 # Union (keep seam)
+
+  # Right Seat
+  - Type: 11 # PuffyBox
+    Pos: [0.55, 0.7, 0.05]
+    Scale: [0.5, 0.15, 0.4]
+    Mat: 0
+    Op: 0
+
+  # --- Back Cushions (Puffy) ---
+  # Left Back
+  - Type: 11 # PuffyBox
+    Pos: [-0.55, 1.1, -0.35]
+    Rot: [0.2, 0, 0] # Reclined
+    Scale: [0.5, 0.35, 0.15]
+    Mat: 0
+    Op: 0
+
+  # Right Back
+  - Type: 11 # PuffyBox
+    Pos: [0.55, 1.1, -0.35]
+    Rot: [0.2, 0, 0]
+    Scale: [0.5, 0.35, 0.15]
+    Mat: 0
+    Op: 0
+
+  # --- Armrests (Rounded) ---
+  # Left Arm
+  - Type: 3 # RoundBox (Medium soft)
+    Pos: [-1.25, 0.7, 0]
+    Scale: [0.15, 0.35, 0.45]
+    Mat: 0
+    Op: 0 # Distinct part
+
+  # Right Arm
+  - Type: 3 # RoundBox
+    Pos: [1.25, 0.7, 0]
+    Scale: [0.15, 0.35, 0.45]
+    Mat: 0
+    Op: 0
+
+  # --- Legs ---
+  # FL
+  - Type: 7 # Cone (Tapered leg)
+    Pos: [-1.0, 0.12, 0.35]
+    Rot: [3.14, 0, 0] # Down
+    Scale: [0.2, 0.98, 0.25] # c, h?
+    # sdCone(p, c, h). h=0.25.
+    Mat: 1
+    Op: 0
+
+  # FR
+  - Type: 7 # Cone
+    Pos: [1.0, 0.12, 0.35]
+    Rot: [3.14, 0, 0]
+    Scale: [0.2, 0.98, 0.25]
+    Mat: 1
+    Op: 0
+
+  # BL
+  - Type: 7 # Cone
+    Pos: [-1.0, 0.12, -0.35]
+    Rot: [3.14, 0, 0]
+    Scale: [0.2, 0.98, 0.25]
+    Mat: 1
+    Op: 0
+
+  # BR
+  - Type: 7 # Cone
+    Pos: [1.0, 0.12, -0.35]
+    Rot: [3.14, 0, 0]
+    Scale: [0.2, 0.98, 0.25]
+    Mat: 1
+    Op: 0

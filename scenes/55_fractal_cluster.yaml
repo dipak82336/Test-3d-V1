@@ -1,0 +1,57 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.8, 0.9] # Cyan
+    Metallic: 0.1
+    Roughness: 0.1
+    Emission: [0.1, 0.4, 0.4]
+
+Objects:
+  # Center
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0]
+    Scale: [0.5, 0.5, 0.5]
+    Mat: 0
+    Op: 0
+
+  # Level 1
+  - Type: 0 # Sphere
+    Pos: [0.8, 0, 0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+  - Type: 0 # Sphere
+    Pos: [-0.8, 0, 0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+  - Type: 0 # Sphere
+    Pos: [0, 0.8, 0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+  - Type: 0 # Sphere
+    Pos: [0, -0.8, 0]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0.8]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+  - Type: 0 # Sphere
+    Pos: [0, 0, -0.8]
+    Scale: [0.3, 0.3, 0.3]
+    Mat: 0
+    Op: 0
+
+  # Level 2 (A few small ones)
+  - Type: 0 # Sphere
+    Pos: [1.2, 0, 0]
+    Scale: [0.15, 0.15, 0.15]
+    Mat: 0
+    Op: 0

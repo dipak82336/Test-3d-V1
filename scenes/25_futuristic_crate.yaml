@@ -1,0 +1,54 @@
+Camera:
+  Pos: [3, 3, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.2, 0.2] # Dark Metal
+    Metallic: 0.9
+    Roughness: 0.4
+  - Color: [1.0, 0.4, 0.0] # Orange Glow
+    Metallic: 0.0
+    Roughness: 0.1
+    Emission: [2.0, 0.8, 0.0]
+
+Objects:
+  # Main Box
+  - Type: 1 # Box
+    Pos: [0, 0, 0]
+    Scale: [1.0, 1.0, 1.0]
+    Mat: 0
+    Op: 0
+
+  # Edge Chamfer (Subtract rotated boxes or use RoundBox, but we want distinct material slots maybe?)
+  # Let's just use RoundBox for the main shape and cut into it.
+
+  # Glow Strip 1
+  - Type: 1 # Box
+    Pos: [0, 0, 1.0]
+    Scale: [0.8, 0.1, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Glow Strip 2
+  - Type: 1 # Box
+    Pos: [0, 0, -1.0]
+    Scale: [0.8, 0.1, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Glow Strip 3
+  - Type: 1 # Box
+    Pos: [1.0, 0, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.8, 0.1, 0.1]
+    Mat: 1
+    Op: 0
+
+  # Glow Strip 4
+  - Type: 1 # Box
+    Pos: [-1.0, 0, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.8, 0.1, 0.1]
+    Mat: 1
+    Op: 0

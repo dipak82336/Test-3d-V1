@@ -1,0 +1,53 @@
+Camera:
+  Pos: [0, 0, 4] # Side View
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.8, 0.8, 0.8] # Chrome
+    Metallic: 1.0
+    Roughness: 0.2
+  - Color: [0.1, 0.8, 0.2] # Green Energy
+    Metallic: 0.0
+    Roughness: 0.0
+    Emission: [0.2, 1.6, 0.4]
+
+Objects:
+  # Grip
+  - Type: 3 # RoundBox
+    Pos: [0, -0.5, 0]
+    Rot: [0, 0, 0.2]
+    Scale: [0.15, 0.5, 0.15]
+    Mat: 0
+    Op: 0
+
+  # Body
+  - Type: 1 # Box
+    Pos: [0.2, 0.2, 0]
+    Scale: [0.4, 0.2, 0.2]
+    Mat: 0
+    Op: 0
+
+  # Barrel
+  - Type: 7 # Cone
+    Pos: [1.2, 0.2, 0]
+    Rot: [0, 0, -1.57] # Pointing right
+    Scale: [0.2, 0.98, 0.8] # c, h
+    Mat: 0
+    Op: 0
+
+  # Energy Ring 1
+  - Type: 5 # Torus
+    Pos: [0.8, 0.2, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.25, 0.05, 0]
+    Mat: 1
+    Op: 0
+
+  # Energy Ring 2
+  - Type: 5 # Torus
+    Pos: [1.4, 0.2, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.2, 0.05, 0]
+    Mat: 1
+    Op: 0

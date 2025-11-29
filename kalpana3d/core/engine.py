@@ -3,6 +3,7 @@ from numba import njit, prange
 from .math import vec3, normalize, dot, cross, length, mix, clamp, reflect
 from ..shapes.sdf import sdSphere, sdBox, sdRoundBox, sdCylinder, sdPlane, sdTorus, sdCapsule, sdCone, sdHexPrism
 from ..shapes.sdf_extras import sdMandelbulb, sdSierpinski
+from .noise import fbm
 
 # CONSTANTS
 MAX_STEPS = 256
@@ -22,6 +23,7 @@ SHAPE_CONE = 7
 SHAPE_HEXPRISM = 8
 SHAPE_MANDELBULB = 9
 SHAPE_SIERPINSKI = 10
+SHAPE_PUFFYBOX = 11
 
 # OPERATIONS
 OP_UNION = 0
@@ -75,7 +77,8 @@ def map_scene(p, num_objects, object_types, inv_matrices, scales, material_ids, 
         elif typ == SHAPE_HEXPRISM: d = sdHexPrism(local_p, vec3(scale[0], scale[1], 0))
         # elif typ == SHAPE_MANDELBULB: d = sdMandelbulb(local_p)
         # elif typ == SHAPE_SIERPINSKI: d = sdSierpinski(local_p)
-        
+        elif typ == SHAPE_PUFFYBOX: d = sdRoundBox(local_p, scale, 0.25)
+
         mat = material_ids[i]
         
         if i == 0:
@@ -221,12 +224,47 @@ def get_material_albedo(p, mat_id, materials):
     mat_idx = int(mat_id)
     albedo = materials[mat_idx, 0:3]
     
+    # Use Roughness channel to determine if we want noise texture
+    # Convention: If Roughness > 1.0, use the fractional part as roughness, and enable noise?
+    # No, let's just hack it: Material ID 0 (usually floor/default) might need checkboard.
+    # Material ID 3 is usually floor in our stress tests.
+
+    # NEW FEATURE: Procedural Textures based on Material ID ranges or properties?
+    # Since we can't change YAML parser easily to add new fields without re-writing parser,
+    # let's use the Material Index as a guide or hardcode for now based on what we see.
+    # OR, we can check if Roughness is specific value.
+
+    # Better: Use position-based noise for Wood/Fabric.
+    # Wood: High FBM stretched on one axis.
+    # Fabric: High frequency noise.
+
+    # Let's add noise to everything that isn't smooth metal/plastic?
+    # Or rely on 'roughness' param.
+    # But user wants "Surface Noise" specifically for Sofa (Fabric) and Table (Wood).
+
+    # Let's detect these materials via their color/roughness combo?
+    # Or simply:
+    # If roughness > 0.6 (e.g. wood, fabric), apply some noise texture.
+
+    r = materials[mat_idx, 4] # Roughness
+
+    if r > 0.5:
+        # Apply subtle noise
+        # Scale p for noise
+        n = np.float32(fbm(p * np.float32(60.0), 3)) # High freq weave
+        # Blend albedo with noise
+        # albedo is float32 array
+        factor = np.float32(0.7)
+        blend = np.float32(0.5)
+        albedo = mix(albedo, albedo * factor, n * blend)
+
     # Procedural Checkerboard for Floor (Material ID 3)
     if mat_idx == 3:
         cx = np.floor(p[0])
         cz = np.floor(p[2])
         if (cx + cz) % 2.0 != 0.0:
             albedo = albedo * vec3(0.5, 0.5, 0.5)
+
     return albedo
 
 @njit(fastmath=True)
@@ -296,7 +334,7 @@ def get_lighting(p, n, rd, mat_id, materials, lights, num_objects, object_types,
         ndoth = max(dot(n, h), 0.0)
         
         # Specular Power
-        spec_pow = mix(256.0, 10.0, roughness)
+        spec_pow = mix(256.0, 1.0, roughness)
         spec = pow(ndoth, spec_pow) * (1.0 - roughness)
         
         # PBR Specular Color (Fresnel-ish)

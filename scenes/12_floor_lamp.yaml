@@ -1,0 +1,80 @@
+Camera:
+  Pos: [3, 4, 3]
+  LookAt: [0, 2, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.2, 0.2] # Black Metal
+    Metallic: 0.8
+    Roughness: 0.3
+  - Color: [0.9, 0.8, 0.6] # Fabric Shade
+    Metallic: 0.0
+    Roughness: 0.9
+    Emission: [0.1, 0.1, 0.1]
+  - Color: [1.0, 1.0, 0.9] # Bulb
+    Metallic: 0.0
+    Roughness: 0.1
+    Emission: [2.0, 2.0, 1.8]
+
+Lights:
+  - Pos: [0, 3.5, 0]
+    Color: [1.0, 0.9, 0.7]
+    Intensity: 5.0
+  - Pos: [5, 8, 5]
+    Color: [1.0, 1.0, 1.0]
+    Intensity: 0.8
+
+Objects:
+  # Base (Rounded)
+  - Type: 3 # RoundBox (Cylinder approx via RoundBox isn't great, let's use Cylinder + Torus or just RoundBox flat)
+    # Let's use RoundBox
+    Pos: [0, 0.05, 0]
+    Scale: [0.5, 0.05, 0.5]
+    Mat: 0
+    Op: 0
+
+  # Pole
+  - Type: 6 # Capsule
+    Pos: [0, 1.8, 0]
+    Scale: [0.05, 3.6, 0] # Height for capsule is distance between points?
+    # sdCapsule: pa = p - a, ba = b - a. Engine: a=(0, -h/2, 0), b=(0, h/2, 0).
+    # So h is full length.
+    Mat: 0
+    Op: 0
+
+  # Shade Outer
+  - Type: 7 # Cone
+    Pos: [0, 3.8, 0]
+    Scale: [0.5, 0.866, 0.6]
+    Rot: [3.14159, 0, 0]
+    Mat: 1
+    Op: 0
+
+  # Shade Inner (Subtract)
+  - Type: 7 # Cone
+    Pos: [0, 3.75, 0]
+    Scale: [0.45, 0.89, 0.6]
+    Rot: [3.14159, 0, 0]
+    Mat: 1
+    Op: 1
+
+  # Bulb
+  - Type: 0 # Sphere
+    Pos: [0, 3.5, 0]
+    Scale: [0.15, 0.15, 0.15]
+    Mat: 2
+    Op: 0
+
+  # Switch Box
+  - Type: 3 # RoundBox
+    Pos: [0.06, 2.5, 0]
+    Scale: [0.04, 0.06, 0.04]
+    Mat: 0
+    Op: 0
+  # Switch Toggle
+  - Type: 2 # Cylinder
+    Pos: [0.1, 2.5, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.01, 0.04, 0]
+    Mat: 0
+    Op: 0

@@ -1,0 +1,31 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.4, 0.4, 0.4] # Grey Stone
+    Metallic: 0.0
+    Roughness: 0.9
+
+Objects:
+  # Rock 1
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0]
+    Scale: [1.0, 0.8, 0.9]
+    Mat: 0
+    Op: 0
+
+  # Rock 2
+  - Type: 0 # Sphere
+    Pos: [1.2, -0.2, 0.2]
+    Scale: [0.7, 0.6, 0.7]
+    Mat: 0
+    Op: 0
+
+  # Rock 3
+  - Type: 0 # Sphere
+    Pos: [-0.8, 0.1, 0.5]
+    Scale: [0.5, 0.5, 0.5]
+    Mat: 0
+    Op: 0

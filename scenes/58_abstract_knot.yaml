@@ -1,0 +1,33 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.9, 0.4, 0.6] # Pink
+    Metallic: 0.5
+    Roughness: 0.3
+
+Objects:
+  # Loop 1
+  - Type: 5 # Torus
+    Pos: [0, 0, 0]
+    Scale: [0.8, 0.1, 0]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Loop 2
+  - Type: 5 # Torus
+    Pos: [0, 0, 0]
+    Rot: [1.57, 0, 0]
+    Scale: [0.8, 0.1, 0]
+    Mat: 0
+    Op: 3 # Smooth Union
+
+  # Loop 3
+  - Type: 5 # Torus
+    Pos: [0, 0, 0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.8, 0.1, 0]
+    Mat: 0
+    Op: 3 # Smooth Union

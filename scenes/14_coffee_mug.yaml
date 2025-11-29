@@ -1,0 +1,32 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0.5, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.9, 0.9, 0.9] # White Ceramic
+    Metallic: 0.0
+    Roughness: 0.2
+
+Objects:
+  # Main Cup Body
+  - Type: 2 # Cylinder
+    Pos: [0, 0.5, 0]
+    Scale: [0.4, 0.5, 0]
+    Mat: 0
+    Op: 0
+
+  # Inner Cup (Hollow)
+  - Type: 2 # Cylinder
+    Pos: [0, 0.55, 0]
+    Scale: [0.35, 0.5, 0]
+    Mat: 0
+    Op: 1 # Subtract
+
+  # Handle (Torus)
+  - Type: 5 # Torus
+    Pos: [0.35, 0.5, 0]
+    Rot: [0, 0, 1.57] # Rotate to side
+    Scale: [0.2, 0.04, 0] # Major, Minor
+    Mat: 0
+    Op: 0
