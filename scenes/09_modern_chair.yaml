@@ -4,52 +4,186 @@ Camera:
   FOV: 50
 
 Materials:
-  - Color: [0.6, 0.4, 0.2] # Wood
+  - Color: [0.1, 0.1, 0.1] # Black Rubber/Plastic
     Metallic: 0.0
-    Roughness: 0.8
+    Roughness: 0.9
   - Color: [0.2, 0.3, 0.5] # Fabric Blue
     Metallic: 0.0
     Roughness: 0.9
+  - Color: [0.9, 0.9, 0.9] # Chrome/Polished Metal
+    Metallic: 1.0
+    Roughness: 0.1
+  - Color: [0.3, 0.3, 0.3] # Bolt Steel
+    Metallic: 0.8
+    Roughness: 0.5
 
 Objects:
-  # Seat
+  # Frame (under seat)
   - Type: 3 # RoundBox
-    Pos: [0, 1.0, 0]
-    Scale: [0.6, 0.1, 0.6]
-    Mat: 1
+    Pos: [0, 0.95, 0]
+    Scale: [0.5, 0.05, 0.5]
+    Mat: 2 # Metal
     Op: 0 # Union
 
-  # Backrest
+  # Seat
   - Type: 3 # RoundBox
-    Pos: [0, 1.8, -0.5]
-    Scale: [0.6, 0.7, 0.1]
-    Mat: 1
+    Pos: [0, 1.05, 0]
+    Scale: [0.6, 0.1, 0.6]
+    Mat: 1 # Fabric
+    Op: 0
+
+  # Bolts for Frame (Corners)
+  # Front Left Bolt
+  - Type: 2 # Cylinder head
+    Pos: [-0.505, 0.95, 0.45] # Stick out side
+    Rot: [0, 0, 1.57] # Pointing X
+    Scale: [0.015, 0.02, 0]
+    Mat: 3 # Steel
+    Op: 0
+
+  # Front Right Bolt
+  - Type: 2
+    Pos: [0.505, 0.95, 0.45]
+    Rot: [0, 0, 1.57]
+    Scale: [0.015, 0.02, 0]
+    Mat: 3
+    Op: 0
+
+  # Back Left Bolt
+  - Type: 2
+    Pos: [-0.505, 0.95, -0.45]
+    Rot: [0, 0, 1.57]
+    Scale: [0.015, 0.02, 0]
+    Mat: 3
+    Op: 0
+
+  # Back Right Bolt
+  - Type: 2
+    Pos: [0.505, 0.95, -0.45]
+    Rot: [0, 0, 1.57]
+    Scale: [0.015, 0.02, 0]
+    Mat: 3
+    Op: 0
+
+  # Backrest Support L
+  - Type: 2 # Cylinder
+    Pos: [-0.4, 1.5, -0.5]
+    Rot: [0.2, 0, 0] # Slight backward tilt
+    Scale: [0.03, 0.6, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Backrest Support R
+  - Type: 2 # Cylinder
+    Pos: [0.4, 1.5, -0.5]
+    Rot: [0.2, 0, 0] # Slight backward tilt
+    Scale: [0.03, 0.6, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Backrest Mount Bolts (Connecting support to seat)
+  - Type: 2
+    Pos: [-0.4, 1.0, -0.5]
+    Rot: [1.57, 0, 0] # Z axis? No, point back.
+    Scale: [0.02, 0.02, 0]
+    Mat: 3
+    Op: 0
+
+  - Type: 2
+    Pos: [0.4, 1.0, -0.5]
+    Rot: [1.57, 0, 0]
+    Scale: [0.02, 0.02, 0]
+    Mat: 3
+    Op: 0
+
+  # Backrest Cushion
+  - Type: 3 # RoundBox
+    Pos: [0, 1.8, -0.6]
+    Rot: [0.2, 0, 0] # Tilted back
+    Scale: [0.6, 0.4, 0.08]
+    Mat: 1 # Fabric
     Op: 0
 
   # Leg FL
   - Type: 2 # Cylinder
-    Pos: [-0.5, 0.5, 0.5]
-    Scale: [0.08, 0.5, 0] # r, h
-    Mat: 0
+    Pos: [-0.45, 0.45, 0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot FL (Rubber Cap)
+  - Type: 2 # Cylinder
+    Pos: [-0.45, 0.02, 0.45]
+    Scale: [0.05, 0.03, 0] # Wider than leg
+    Mat: 0 # Rubber
+    Op: 0
+
+  # Washer above foot?
+  - Type: 5 # Torus
+    Pos: [-0.45, 0.05, 0.45]
+    Scale: [0.045, 0.005, 0]
+    Mat: 3
     Op: 0
 
   # Leg FR
   - Type: 2 # Cylinder
-    Pos: [0.5, 0.5, 0.5]
-    Scale: [0.08, 0.5, 0]
+    Pos: [0.45, 0.45, 0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot FR
+  - Type: 2 # Cylinder
+    Pos: [0.45, 0.02, 0.45]
+    Scale: [0.05, 0.03, 0]
     Mat: 0
+    Op: 0
+
+  # Washer FR
+  - Type: 5 # Torus
+    Pos: [0.45, 0.05, 0.45]
+    Scale: [0.045, 0.005, 0]
+    Mat: 3
     Op: 0
 
   # Leg BL
   - Type: 2 # Cylinder
-    Pos: [-0.5, 0.5, -0.5]
-    Scale: [0.08, 0.5, 0]
+    Pos: [-0.45, 0.45, -0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot BL
+  - Type: 2 # Cylinder
+    Pos: [-0.45, 0.02, -0.45]
+    Scale: [0.05, 0.03, 0]
     Mat: 0
+    Op: 0
+
+  # Washer BL
+  - Type: 5 # Torus
+    Pos: [-0.45, 0.05, -0.45]
+    Scale: [0.045, 0.005, 0]
+    Mat: 3
     Op: 0
 
   # Leg BR
   - Type: 2 # Cylinder
-    Pos: [0.5, 0.5, -0.5]
-    Scale: [0.08, 0.5, 0]
+    Pos: [0.45, 0.45, -0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot BR
+  - Type: 2 # Cylinder
+    Pos: [0.45, 0.02, -0.45]
+    Scale: [0.05, 0.03, 0]
     Mat: 0
+    Op: 0
+
+  # Washer BR
+  - Type: 5 # Torus
+    Pos: [0.45, 0.05, -0.45]
+    Scale: [0.045, 0.005, 0]
+    Mat: 3
     Op: 0
