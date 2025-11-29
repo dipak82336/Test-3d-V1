@@ -10,25 +10,63 @@ Materials:
   - Color: [0.8, 0.8, 0.8] # Chrome
     Metallic: 1.0
     Roughness: 0.1
+  - Color: [0.2, 0.2, 0.2] # Rubber/Plastic Base
+    Metallic: 0.0
+    Roughness: 0.9
 
 Objects:
-  # Table Top
+  # Table Top Surface (Main)
   - Type: 2 # Cylinder
     Pos: [0, 1.2, 0]
-    Scale: [1.2, 0.05, 0] # r, h
+    Scale: [1.2, 0.04, 0] # r, h
     Mat: 0
     Op: 0
 
-  # Pedestal
+  # Table Top Bevel (Below)
+  - Type: 7 # Cone (used as bevel chamfer)
+    Pos: [0, 1.15, 0]
+    Scale: [1.0, 0.05, 0] # Slightly smaller radius
+    Mat: 0
+    Op: 0
+
+  # Connection Plate (between leg and top)
   - Type: 2 # Cylinder
-    Pos: [0, 0.6, 0]
-    Scale: [0.15, 0.6, 0] # r, h (Total height 1.2)
+    Pos: [0, 1.12, 0]
+    Scale: [0.3, 0.02, 0]
     Mat: 1
     Op: 0
 
-  # Base
+  # Pedestal Main Column
   - Type: 2 # Cylinder
-    Pos: [0, 0.05, 0]
-    Scale: [0.6, 0.05, 0] # r, h
+    Pos: [0, 0.6, 0]
+    Scale: [0.10, 0.5, 0] # r, h
     Mat: 1
+    Op: 0
+
+  # Pedestal Detail Ring (Top)
+  - Type: 5 # Torus
+    Pos: [0, 1.0, 0]
+    Scale: [0.12, 0.02, 0]
+    Mat: 1
+    Op: 0
+
+  # Pedestal Detail Ring (Bottom)
+  - Type: 5 # Torus
+    Pos: [0, 0.2, 0]
+    Scale: [0.15, 0.03, 0]
+    Mat: 1
+    Op: 0
+
+  # Base Slope (Cone)
+  - Type: 7 # Cone
+    Pos: [0, 0.1, 0]
+    Scale: [0.5, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Base Plate
+  - Type: 2 # Cylinder
+    Pos: [0, 0.02, 0]
+    Scale: [0.6, 0.02, 0]
+    Mat: 2 # Rubber/Dark base
     Op: 0
