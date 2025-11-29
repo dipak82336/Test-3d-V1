@@ -5,51 +5,106 @@ Camera:
 
 Materials:
   - Color: [0.6, 0.4, 0.2] # Wood
-    Metallic: 0.0
-    Roughness: 0.8
+    Metallic: 0.1
+    Roughness: 0.6
   - Color: [0.2, 0.3, 0.5] # Fabric Blue
     Metallic: 0.0
     Roughness: 0.9
+  - Color: [0.8, 0.8, 0.8] # Metal (for legs)
+    Metallic: 0.9
+    Roughness: 0.2
 
 Objects:
-  # Seat
+  # Frame (under seat)
   - Type: 3 # RoundBox
-    Pos: [0, 1.0, 0]
-    Scale: [0.6, 0.1, 0.6]
-    Mat: 1
+    Pos: [0, 0.95, 0]
+    Scale: [0.5, 0.05, 0.5]
+    Mat: 2 # Metal
     Op: 0 # Union
 
-  # Backrest
+  # Seat
   - Type: 3 # RoundBox
-    Pos: [0, 1.8, -0.5]
-    Scale: [0.6, 0.7, 0.1]
-    Mat: 1
+    Pos: [0, 1.05, 0]
+    Scale: [0.6, 0.1, 0.6]
+    Mat: 1 # Fabric
+    Op: 0
+
+  # Backrest Support L
+  - Type: 2 # Cylinder
+    Pos: [-0.4, 1.5, -0.5]
+    Rot: [0.2, 0, 0] # Slight backward tilt
+    Scale: [0.03, 0.6, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Backrest Support R
+  - Type: 2 # Cylinder
+    Pos: [0.4, 1.5, -0.5]
+    Rot: [0.2, 0, 0] # Slight backward tilt
+    Scale: [0.03, 0.6, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Backrest Cushion
+  - Type: 3 # RoundBox
+    Pos: [0, 1.8, -0.6]
+    Rot: [0.2, 0, 0] # Tilted back
+    Scale: [0.6, 0.4, 0.08]
+    Mat: 1 # Fabric
     Op: 0
 
   # Leg FL
   - Type: 2 # Cylinder
-    Pos: [-0.5, 0.5, 0.5]
-    Scale: [0.08, 0.5, 0] # r, h
-    Mat: 0
+    Pos: [-0.45, 0.45, 0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot FL
+  - Type: 2 # Cylinder
+    Pos: [-0.45, 0.02, 0.45]
+    Scale: [0.05, 0.02, 0]
+    Mat: 0 # Wood accent? Or rubber (dark material needed)
     Op: 0
 
   # Leg FR
   - Type: 2 # Cylinder
-    Pos: [0.5, 0.5, 0.5]
-    Scale: [0.08, 0.5, 0]
+    Pos: [0.45, 0.45, 0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot FR
+  - Type: 2 # Cylinder
+    Pos: [0.45, 0.02, 0.45]
+    Scale: [0.05, 0.02, 0]
     Mat: 0
     Op: 0
 
   # Leg BL
   - Type: 2 # Cylinder
-    Pos: [-0.5, 0.5, -0.5]
-    Scale: [0.08, 0.5, 0]
+    Pos: [-0.45, 0.45, -0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot BL
+  - Type: 2 # Cylinder
+    Pos: [-0.45, 0.02, -0.45]
+    Scale: [0.05, 0.02, 0]
     Mat: 0
     Op: 0
 
   # Leg BR
   - Type: 2 # Cylinder
-    Pos: [0.5, 0.5, -0.5]
-    Scale: [0.08, 0.5, 0]
+    Pos: [0.45, 0.45, -0.45]
+    Scale: [0.04, 0.5, 0]
+    Mat: 2 # Metal
+    Op: 0
+
+  # Foot BR
+  - Type: 2 # Cylinder
+    Pos: [0.45, 0.02, -0.45]
+    Scale: [0.05, 0.02, 0]
     Mat: 0
     Op: 0
