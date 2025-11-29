@@ -1,0 +1,82 @@
+Camera:
+  Pos: [0, 4, 0.1] # Top Down
+  LookAt: [0, 0, 0]
+  FOV: 30
+
+Materials:
+  - Color: [1.0, 0.8, 0.0] # Yellow Center
+    Metallic: 0.0
+    Roughness: 0.8
+  - Color: [1.0, 0.2, 0.5] # Pink Petals
+    Metallic: 0.0
+    Roughness: 0.5
+
+Objects:
+  # Center
+  - Type: 0 # Sphere
+    Pos: [0, 0, 0]
+    Scale: [0.5, 0.5, 0.5]
+    Mat: 0
+    Op: 0
+
+  # Petal 1
+  - Type: 0 # Sphere (Flattened)
+    Pos: [1.0, 0, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 2
+  - Type: 0 # Sphere
+    Pos: [-1.0, 0, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 3
+  - Type: 0 # Sphere
+    Pos: [0, 0, 1.0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 4
+  - Type: 0 # Sphere
+    Pos: [0, 0, -1.0]
+    Rot: [0, 1.57, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 5
+  - Type: 0 # Sphere
+    Pos: [0.7, 0, 0.7]
+    Rot: [0, 0.78, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 6
+  - Type: 0 # Sphere
+    Pos: [-0.7, 0, -0.7]
+    Rot: [0, 0.78, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 7
+  - Type: 0 # Sphere
+    Pos: [0.7, 0, -0.7]
+    Rot: [0, -0.78, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0
+
+  # Petal 8
+  - Type: 0 # Sphere
+    Pos: [-0.7, 0, 0.7]
+    Rot: [0, -0.78, 0]
+    Scale: [0.6, 0.1, 0.4]
+    Mat: 1
+    Op: 0

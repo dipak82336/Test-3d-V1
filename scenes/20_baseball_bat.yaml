@@ -1,0 +1,36 @@
+Camera:
+  Pos: [0, 4, 0]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.8, 0.6, 0.4] # Ash Wood
+    Metallic: 0.0
+    Roughness: 0.6
+
+Objects:
+  # Handle
+  - Type: 7 # Cone (tapered cylinderish)
+    Pos: [-1.5, 0, 0]
+    Rot: [0, 0, -1.57]
+    Scale: [0.1, 0.99, 1.0] # approx
+    Mat: 0
+    Op: 0
+  # We need a proper bat shape. Capsule?
+  # Let's use Capsule for main body + thinner one for handle?
+
+  # Barrel (Thick part)
+  - Type: 6 # Capsule
+    Pos: [0.5, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.15, 1.5, 0]
+    Mat: 0
+    Op: 0
+
+  # Handle (Thin part)
+  - Type: 6 # Capsule
+    Pos: [-1.0, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.08, 1.0, 0]
+    Mat: 0
+    Op: 0 # Union

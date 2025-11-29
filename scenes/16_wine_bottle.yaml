@@ -1,0 +1,41 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 1, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.1, 0.3, 0.1] # Dark Green Glass
+    Metallic: 0.0
+    Roughness: 0.1
+  - Color: [0.4, 0.0, 0.0] # Red Wine Label/Cap
+    Metallic: 0.0
+    Roughness: 0.5
+
+Objects:
+  # Body
+  - Type: 2 # Cylinder
+    Pos: [0, 0.8, 0]
+    Scale: [0.35, 0.8, 0]
+    Mat: 0
+    Op: 0
+
+  # Shoulder (Sphere)
+  - Type: 0 # Sphere
+    Pos: [0, 1.6, 0]
+    Scale: [0.35, 0.35, 0.35]
+    Mat: 0
+    Op: 0
+
+  # Neck
+  - Type: 2 # Cylinder
+    Pos: [0, 2.0, 0]
+    Scale: [0.1, 0.5, 0]
+    Mat: 0
+    Op: 0
+
+  # Cork/Cap area
+  - Type: 2 # Cylinder
+    Pos: [0, 2.4, 0]
+    Scale: [0.11, 0.1, 0]
+    Mat: 1
+    Op: 0

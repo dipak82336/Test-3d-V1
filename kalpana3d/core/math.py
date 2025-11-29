@@ -30,7 +30,9 @@ def length(v):
 
 @njit(fastmath=True)
 def mix(a, b, t):
-    return a * (1.0 - t) + b * t
+    # Ensure float32 operation
+    one = np.float32(1.0)
+    return a * (one - t) + b * t
 
 @njit(fastmath=True)
 def clamp(x, min_val, max_val):

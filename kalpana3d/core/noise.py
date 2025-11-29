@@ -1,6 +1,6 @@
 import numpy as np
 from numba import njit
-from kalpana3d.math_core import vec3, dot, mix
+from .math import vec3, dot, mix
 
 @njit(fastmath=True)
 def hash13(p):
@@ -36,12 +36,13 @@ def noise(p):
 
 @njit(fastmath=True)
 def fbm(p, octaves):
-    v = 0.0
-    a = 0.5
+    p = p.astype(np.float32)
+    v = np.float32(0.0)
+    a = np.float32(0.5)
     shift = vec3(100.0, 100.0, 100.0)
-    # Numba loop
+
     for i in range(octaves):
         v += a * noise(p)
-        p = p * 2.0 + shift
-        a *= 0.5
+        p = p * np.float32(2.0) + shift
+        a *= np.float32(0.5)
     return v

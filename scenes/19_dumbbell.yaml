@@ -1,0 +1,37 @@
+Camera:
+  Pos: [3, 2, 3]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.2, 0.2, 0.2] # Rubber Black
+    Metallic: 0.0
+    Roughness: 0.8
+  - Color: [0.7, 0.7, 0.7] # Chrome Handle
+    Metallic: 0.9
+    Roughness: 0.3
+
+Objects:
+  # Handle
+  - Type: 2 # Cylinder
+    Pos: [0, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.1, 0.6, 0]
+    Mat: 1
+    Op: 0
+
+  # Weight Left
+  - Type: 8 # HexPrism
+    Pos: [-0.9, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.4, 0.3, 0] # r, h
+    Mat: 0
+    Op: 0
+
+  # Weight Right
+  - Type: 8 # HexPrism
+    Pos: [0.9, 0, 0]
+    Rot: [0, 0, 1.57]
+    Scale: [0.4, 0.3, 0]
+    Mat: 0
+    Op: 0

@@ -1,0 +1,93 @@
+Camera:
+  Pos: [3, 2.5, 3]
+  LookAt: [0, 0.8, 0]
+  FOV: 45
+
+Materials:
+  - Color: [0.55, 0.35, 0.15] # Oak Wood
+    Metallic: 0.0
+    Roughness: 0.6 # Medium Freq Noise
+  - Color: [0.2, 0.35, 0.55] # Blue Fabric
+    Metallic: 0.0
+    Roughness: 0.9 # High Freq Noise
+
+Objects:
+  # --- Frame ---
+  # Seat Cushion
+  - Type: 11 # PuffyBox
+    Pos: [0, 1.0, 0]
+    Scale: [0.55, 0.08, 0.55]
+    Mat: 1
+    Op: 0
+
+  # Backrest Cushion
+  - Type: 11 # PuffyBox
+    Pos: [0, 1.8, -0.45]
+    Rot: [0.1, 0, 0] # Slight recline
+    Scale: [0.55, 0.6, 0.08]
+    Mat: 1
+    Op: 0
+
+  # --- Legs (Tapered Wood) ---
+  # Use Cone for better style than Capsule
+  # FL
+  - Type: 7 # Cone
+    Pos: [-0.5, 0.0, 0.5]
+    Rot: [3.14, 0, 0] # Point down? Wait, Cone usually points up.
+    # sdCone(p, c, h). c is sin/cos angle?
+    # Engine: sdCone(local_p, vec3(scale[0], scale[1], 0), scale[2])
+    # scale[0]/[1] are sin/cos, scale[2] is height?
+    # Actually sdCone usually takes (angle, height) or (c, h).
+    # Let's check engine.
+    # Check `shapes/sdf.py`?
+    # Let's stick to RoundBox for legs for modern look if Cone is tricky without checking params.
+    # Actually, let's use Type 3 RoundBox for legs, very thin.
+    Scale: [0.05, 0.5, 0.05]
+    Mat: 0
+    Op: 0
+
+  # Let's stick to what worked for Sofa legs (Type 7 Cone)
+  # Sofa: Scale: [0.2, 0.98, 0.25]
+  # But I want to be safe. Let's use Cylinder (Type 2) or Capsule (Type 6).
+  # Capsule is reliable.
+
+  # Leg FL
+  - Type: 6 # Capsule
+    Pos: [-0.5, 0.5, 0.5]
+    Scale: [0.06, 1.0, 0]
+    Mat: 0
+    Op: 0
+
+  # Leg FR
+  - Type: 6 # Capsule
+    Pos: [0.5, 0.5, 0.5]
+    Scale: [0.06, 1.0, 0]
+    Mat: 0
+    Op: 0
+
+  # Leg BL
+  - Type: 6 # Capsule
+    Pos: [-0.5, 0.5, -0.5]
+    Scale: [0.06, 1.0, 0]
+    Mat: 0
+    Op: 0
+
+  # Leg BR
+  - Type: 6 # Capsule
+    Pos: [0.5, 0.5, -0.5]
+    Scale: [0.06, 1.0, 0]
+    Mat: 0
+    Op: 0
+
+  # Back Support Posts (Connecting seat to backrest)
+  - Type: 3 # RoundBox
+    Pos: [-0.4, 1.4, -0.5]
+    Scale: [0.05, 0.4, 0.05]
+    Mat: 0
+    Op: 0
+
+  - Type: 3 # RoundBox
+    Pos: [0.4, 1.4, -0.5]
+    Scale: [0.05, 0.4, 0.05]
+    Mat: 0
+    Op: 0

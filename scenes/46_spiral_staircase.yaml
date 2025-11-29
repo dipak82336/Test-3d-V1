@@ -1,0 +1,59 @@
+Camera:
+  Pos: [3, 4, 3]
+  LookAt: [0, 1.5, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.3, 0.3, 0.3] # Metal
+    Metallic: 0.8
+    Roughness: 0.4
+  - Color: [0.6, 0.4, 0.2] # Wood Steps
+    Metallic: 0.0
+    Roughness: 0.6
+
+Objects:
+  # Central Pole
+  - Type: 2 # Cylinder
+    Pos: [0, 1.5, 0]
+    Scale: [0.1, 1.5, 0]
+    Mat: 0
+    Op: 0
+
+  # Step 1
+  - Type: 1 # Box
+    Pos: [0.5, 0.2, 0]
+    Scale: [0.5, 0.05, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Step 2
+  - Type: 1 # Box
+    Pos: [0.4, 0.6, 0.4] # Rotated pos approx
+    Rot: [0, 0.78, 0]
+    Scale: [0.5, 0.05, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Step 3
+  - Type: 1 # Box
+    Pos: [0, 1.0, 0.5]
+    Rot: [0, 1.57, 0]
+    Scale: [0.5, 0.05, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Step 4
+  - Type: 1 # Box
+    Pos: [-0.4, 1.4, 0.4]
+    Rot: [0, 2.35, 0]
+    Scale: [0.5, 0.05, 0.2]
+    Mat: 1
+    Op: 0
+
+  # Step 5
+  - Type: 1 # Box
+    Pos: [-0.5, 1.8, 0]
+    Rot: [0, 3.14, 0]
+    Scale: [0.5, 0.05, 0.2]
+    Mat: 1
+    Op: 0

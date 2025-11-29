@@ -1,0 +1,53 @@
+Camera:
+  Pos: [2, 2, 4]
+  LookAt: [0, 0, 0]
+  FOV: 50
+
+Materials:
+  - Color: [0.7, 0.7, 0.8] # Blue Steel
+    Metallic: 0.8
+    Roughness: 0.3
+  - Color: [0.1, 0.9, 0.9] # Cyan Light
+    Metallic: 0.0
+    Roughness: 0.1
+    Emission: [0.2, 1.8, 1.8]
+
+Objects:
+  # Head
+  - Type: 3 # RoundBox
+    Pos: [0, 0, 0]
+    Scale: [0.8, 1.0, 0.8]
+    Mat: 0
+    Op: 0
+
+  # Eye Left
+  - Type: 2 # Cylinder
+    Pos: [-0.4, 0.2, 0.8]
+    Rot: [1.57, 0, 0]
+    Scale: [0.2, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Eye Right
+  - Type: 2 # Cylinder
+    Pos: [0.4, 0.2, 0.8]
+    Rot: [1.57, 0, 0]
+    Scale: [0.2, 0.1, 0]
+    Mat: 1
+    Op: 0
+
+  # Antenna Left
+  - Type: 2 # Cylinder
+    Pos: [-0.8, 1.0, 0]
+    Rot: [0, 0, -0.5]
+    Scale: [0.05, 0.6, 0]
+    Mat: 0
+    Op: 0
+
+  # Antenna Right
+  - Type: 2 # Cylinder
+    Pos: [0.8, 1.0, 0]
+    Rot: [0, 0, 0.5]
+    Scale: [0.05, 0.6, 0]
+    Mat: 0
+    Op: 0
